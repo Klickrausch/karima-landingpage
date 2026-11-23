@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dauerhafte Haarentfernung Neuss | Kostenlose Beratung bei Karima Beauty</title>
+  <meta name="description" content="Dauerhafte Haarentfernung in Neuss mit dem Mediostar-Hochleistungslaser. NiSV-zertifiziert, 4,9 ★ bei über 100 Google-Bewertungen. Achseln ab 49 €. Jetzt kostenlose Beratung buchen.">
+  <meta name="theme-color" content="#7d1d24">
+  <!-- Ads-Landingpage: nicht indexieren, damit sie nicht mit der SEO-Seite konkurriert -->
+  <meta name="robots" content="noindex, follow">
+
+  <!-- DSGVO: Bunny Fonts statt Google Fonts -->
+  <link rel="preconnect" href="https://fonts.bunny.net">
+  <link href="https://fonts.bunny.net/css?family=playfair-display:500,600,500i|lato:400,700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="https://karimabeauty.de/wp-content/uploads/2026/03/IMG_6012.jpg">
+
+  <!--
+    TRACKING (vor Livegang einsetzen):
+    Google-Ads-Tag (gtag.js) + Conversion-Aktion "Klick auf Beratung buchen" hier einbinden.
+    erst NACH Einwilligung im Cookie-Banner laden. Alle CTA-Links tragen data-cta="…",
+    das Script am Ende schiebt bei Klick ein Event "lp_cta_click" in den dataLayer.
+  -->
+
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{
+      --cream:#f7f2ea;
+      --sand:#ede3d3;
+      --white:#fffdf9;
+      --ink:#2a2220;
+      --muted:#6b5d56;
+      --wine:#7d1d24;
+      --wine-dark:#5e141a;
+      --gold:#b08d57;
+      --gold-soft:#d8c29b;
+      --line:#e2d6c4;
+      --radius:18px;
+      --shadow:0 10px 30px rgba(42,34,32,.08);
+      --serif:'Playfair Display',Georgia,serif;
+      --sans:'Lato','Helvetica Neue',Arial,sans-serif;
+    }
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+    img{max-width:100%;height:auto;display:block}
+    a{color:inherit}
+    .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+    .narrow{max-width:720px}
+    h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;letter-spacing:-.01em}
+    h2{font-size:clamp(1.7rem,4.2vw,2.5rem);margin-bottom:14px}
+    h2 em,h1 em{font-style:italic;font-weight:500;color:var(--wine)}
+    .eyebrow{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+    .lead{font-size:1.08rem;color:var(--muted);max-width:620px}
+    section{padding:76px 0}
+    .center{text-align:center}
+    .center .lead{margin:0 auto}
+    .stars{color:#e0a526;letter-spacing:1px}
+
+    /* Buttons */
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--wine);color:#fff;text-decoration:none;font-weight:700;font-size:1.05rem;padding:18px 34px;border-radius:999px;box-shadow:0 10px 24px rgba(125,29,36,.28);transition:transform .15s,background .2s;min-height:56px}
+    .btn:hover{background:var(--wine-dark);transform:translateY(-2px)}
+    .btn svg{width:18px;height:18px;flex:none}
+    .micro{font-size:.86rem;color:var(--muted);margin-top:12px}
+    .micro b{color:var(--ink)}
+
+    /* Header: bewusst ohne Menü */
+    header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+    .head{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .logo img{height:44px;width:auto;mix-blend-mode:multiply}
+    .head-right{display:flex;align-items:center;gap:14px}
+    .head-rating{font-size:.82rem;color:var(--muted);white-space:nowrap}
+    .head-rating b{color:var(--ink)}
+    .head-cta{font-size:.9rem;font-weight:700;color:var(--wine);text-decoration:none;border:1.5px solid var(--wine);padding:9px 18px;border-radius:999px;white-space:nowrap}
+    .head-cta:hover{background:var(--wine);color:#fff}
+
+    /* Hero */
+    .hero{padding:56px 0 64px;background:linear-gradient(180deg,var(--white) 0%,var(--cream) 100%)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+    .hero h1{font-size:clamp(2.1rem,4.6vw,3.2rem);margin-bottom:18px}
+    .hero .lead{margin-bottom:24px}
+    .rating{display:inline-flex;align-items:center;gap:8px;font-size:.92rem;color:var(--muted);background:var(--white);border:1px solid var(--line);padding:6px 14px;border-radius:999px}
+    .rating b{color:var(--ink)}
+    .hero .rating{margin-top:18px}
+    .checks{list-style:none;margin:0 0 28px;display:grid;gap:10px}
+    .checks li{display:flex;gap:10px;align-items:flex-start}
+    .checks li::before{content:"";flex:0 0 22px;height:22px;border-radius:50%;background:var(--wine) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/12px no-repeat;margin-top:2px}
+    .checks b{color:var(--wine)}
+    .hero-img{position:relative}
+    .hero-img img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
+    .badge{position:absolute;left:-18px;bottom:28px;background:var(--white);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center;max-width:270px}
+    .badge strong{font-family:var(--serif);font-size:1.8rem;color:var(--wine);line-height:1}
+    .badge span{font-size:.84rem;color:var(--muted);line-height:1.35}
+
+    /* Trust-Leiste */
+    .trustbar{background:var(--ink);color:#f3ebe0;padding:22px 0}
+    .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}
+    .trust-grid strong{display:block;font-family:var(--serif);font-size:1.45rem;color:#fff}
+    .trust-grid span{font-size:.82rem;opacity:.8}
+
+    /* Problem */
+    .pain-list{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:36px}
+    .pain{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:22px 22px 22px 56px;position:relative;font-size:1rem}
+    .pain::before{content:"✕";position:absolute;left:20px;top:21px;width:24px;height:24px;border-radius:50%;background:var(--sand);color:var(--wine);font-size:.78rem;font-weight:700;display:grid;place-items:center}
+    .pain-close{margin-top:32px;font-family:var(--serif);font-size:1.3rem;font-style:italic;color:var(--wine)}
+
+    /* Warum hier */
+    .why{background:var(--white)}
+    .compare{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+    .col{border-radius:var(--radius);padding:30px}
+    .col h3{font-size:1.25rem;margin-bottom:16px}
+    .col ul{list-style:none;display:grid;gap:12px}
+    .col li{padding-left:28px;position:relative}
+    .col.bad{background:var(--cream);color:var(--muted)}
+    .col.bad li::before{content:"•";position:absolute;left:6px;font-weight:700}
+    .col.good{background:var(--ink);color:#f3ebe0}
+    .col.good h3{color:#fff}
+    .col.good li::before{content:"✓";position:absolute;left:4px;color:var(--gold);font-weight:700}
+    .zones{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}
+    .zones span{background:var(--cream);border:1px solid var(--line);padding:9px 16px;border-radius:999px;font-weight:700;font-size:.92rem}
+
+    /* Schmerz & Scham */
+    .fears-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}
+    .fears-img{position:relative}
+    .fears-img img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px}
+    .fears-img .quote{position:absolute;right:-18px;bottom:24px;max-width:300px;background:var(--white);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);font-size:.9rem}
+    .fears-img .quote .stars{font-size:.8rem}
+    .fears-img .quote small{display:block;color:var(--muted);margin-top:6px;font-size:.78rem}
+    .fear{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin-top:16px}
+    .fear h3{font-size:1.2rem;margin-bottom:8px;display:flex;gap:10px;align-items:center}
+    .fear h3 span{font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--wine);padding:3px 9px;border-radius:6px}
+    .fear p{color:var(--muted);font-size:.98rem}
+    .fear ul{list-style:none;margin-top:10px;display:grid;gap:6px}
+    .fear li{padding-left:24px;position:relative;font-size:.96rem}
+    .fear li::before{content:"✓";position:absolute;left:2px;color:var(--wine);font-weight:700}
+
+    /* Bewertungen */
+    .reviews{background:var(--sand)}
+    .rev-head{display:flex;flex-direction:column;align-items:center;gap:8px;margin-bottom:36px}
+    .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .rev{background:var(--white);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px}
+    .rev p{font-size:1rem}
+    .who{margin-top:auto;display:flex;align-items:center;gap:12px}
+    .avatar{width:40px;height:40px;border-radius:50%;background:var(--wine);color:#fff;font-weight:700;display:grid;place-items:center;font-size:.95rem;flex:none}
+    .who b{display:block;font-size:.95rem}
+    .who small{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:.8rem}
+    .g{width:14px;height:14px}
+
+    /* Ablauf */
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;counter-reset:s}
+    .step{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;position:relative;overflow:hidden}
+    .step img{margin:-30px -26px 22px;width:calc(100% + 52px);max-width:none;aspect-ratio:16/10;object-fit:cover;object-position:center 30%}
+    .step h3{font-size:1.15rem;margin-bottom:8px;display:flex;gap:12px;align-items:center}
+    .step h3::before{counter-increment:s;content:counter(s);font-family:var(--serif);font-size:1.1rem;color:var(--wine);width:38px;height:38px;flex:none;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center}
+    .step p{color:var(--muted);font-size:.98rem}
+    .step .tag{display:inline-block;margin-top:12px;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--wine);background:var(--cream);padding:4px 10px;border-radius:6px}
+
+    /* Preise */
+    .prices{background:var(--white)}
+    .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+    .price{border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--cream)}
+    .price span{font-weight:700}
+    .price strong{font-family:var(--serif);font-size:1.35rem;color:var(--wine);white-space:nowrap}
+    .packs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+    .pack{background:var(--ink);color:#f3ebe0;border-radius:var(--radius);padding:26px 28px;position:relative}
+    .pack h3{color:#fff;font-size:1.3rem;margin-bottom:4px}
+    .pack p{font-size:.9rem;opacity:.8}
+    .pack .amount{margin-top:14px;display:flex;align-items:baseline;gap:10px}
+    .pack .amount strong{font-family:var(--serif);font-size:2.1rem;color:#fff}
+    .pack .amount s{opacity:.6}
+    .pack .save{position:absolute;top:22px;right:22px;background:var(--gold);color:var(--ink);font-size:.78rem;font-weight:700;padding:4px 10px;border-radius:999px}
+    .price-note{margin-top:22px;text-align:center;color:var(--muted);font-size:.95rem}
+    .price-note b{color:var(--ink)}
+
+    /* Über Karima + Video */
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+    .about p{color:var(--muted);margin-bottom:14px}
+    .sign{font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--wine);margin-top:8px}
+    .video{position:relative;border-radius:24px;overflow:hidden;background:var(--ink);aspect-ratio:16/9;box-shadow:var(--shadow)}
+    .video button{all:unset;cursor:pointer;position:absolute;inset:0;display:block}
+    .video button img{width:100%;height:100%;object-fit:cover;object-position:center 18%;opacity:.82}
+    .video .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;background:var(--wine);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+    .video .play svg{width:28px;height:28px;fill:#fff;margin-left:4px}
+    .video .vlabel{position:absolute;left:16px;bottom:14px;color:#fff;font-weight:700;font-size:.95rem;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+    .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .video-note{font-size:.76rem;color:var(--muted);margin-top:8px;text-align:center}
+    .order-first{order:-1}
+
+    /* Für wen */
+    .fit{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+    .fit .col{background:var(--white);border:1px solid var(--line);color:var(--ink)}
+    .fit .col.no{background:transparent}
+    .fit .col li::before{position:absolute;left:4px;font-weight:700}
+    .fit .yes li::before{content:"✓";color:var(--wine)}
+    .fit .no li::before{content:"✕";color:var(--muted);font-size:.85rem;top:2px}
+    .fit .no li{color:var(--muted)}
+
+    /* FAQ */
+    .faq{max-width:780px;margin:40px auto 0}
+    details{background:var(--white);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+    summary{cursor:pointer;list-style:none;padding:20px 56px 20px 22px;font-weight:700;position:relative;min-height:56px}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--wine);font-weight:400;transition:transform .2s}
+    details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+    details p{padding:0 22px 22px;color:var(--muted)}
+
+    /* Final CTA */
+    .final{background:var(--ink);color:#f3ebe0;text-align:center}
+    .final h2{color:#fff}
+    .final h2 em{color:var(--gold-soft)}
+    .final .lead{color:#d9cdbd;margin:0 auto 30px}
+    .final .micro{color:#cbbfae}
+    .final .micro b{color:#fff}
+    .alt{margin-top:22px;font-size:.95rem;color:#d9cdbd}
+    .alt a{color:#fff;font-weight:700}
+    .contact{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:52px;padding-top:36px;border-top:1px solid rgba(255,255,255,.12);font-size:.93rem;text-align:center}
+    .contact strong{display:block;color:var(--gold);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+    .contact a{text-decoration:none}
+
+    footer{background:#1f1917;color:#9d8f83;font-size:.82rem;padding:22px 0 100px;text-align:center}
+    footer a{color:#cbbfae;margin:0 10px}
+
+    .sticky{display:none}
+
+    @media (max-width:900px){
+      .hero-grid,.about-grid,.fears-grid{grid-template-columns:1fr;gap:34px}
+      .hero-img img{aspect-ratio:16/11;border-radius:22px}
+      .badge{left:12px;bottom:-22px}
+      .hero{padding-top:32px}
+      .rev-grid,.steps{grid-template-columns:1fr}
+      .price-grid{grid-template-columns:1fr 1fr}
+      .trust-grid{grid-template-columns:repeat(2,1fr);row-gap:20px}
+      .fears-img img{aspect-ratio:4/3;object-position:center 35%;border-radius:22px}
+      .fears-img .quote{position:static;max-width:none;margin:-40px 14px 0;position:relative}
+      .order-first{order:0}
+      .head-rating{display:none}
+    }
+    @media (max-width:680px){
+      body{font-size:16px}
+      section{padding:58px 0}
+      .pain-list,.compare,.fit,.contact,.packs{grid-template-columns:1fr}
+      .price-grid{grid-template-columns:1fr 1fr;gap:10px}
+      .price{flex-direction:column;align-items:flex-start;gap:2px;padding:14px 16px}
+      .price span{font-size:.92rem}
+      .btn{width:100%;padding:18px 20px}
+      .head-cta{display:none}
+      .head-rating{display:block}
+      .col{padding:24px 22px}
+      .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--white);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:10px;box-shadow:0 -6px 20px rgba(0,0,0,.08);transform:translateY(110%);transition:transform .25s}
+      .sticky.show{transform:none}
+      .sticky .btn{padding:14px 16px;font-size:1rem;box-shadow:none;min-height:52px}
+      .sticky .wa{flex:0 0 52px;height:52px;display:grid;place-items:center;border:1.5px solid var(--line);border-radius:999px}
+      .sticky .wa svg{width:22px;height:22px;fill:#25a244}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head">
+    <a class="logo" href="#top" aria-label="Karima Beauty">
+      <img src="https://karimabeauty.de/wp-content/uploads/2025/11/8e1e816d-4f10-48e3-8d02-2ca29016e588-480x317.jpg" alt="Karima Beauty Logo" width="67" height="44">
+    </a>
+    <div class="head-right">
+      <span class="head-rating"><span class="stars">★</span> <b>4,9</b> · 101 Google-Bewertungen</span>
+      <a class="head-cta" href="https://www.fresha.com/de/a/karima-beauty-neuss-further-strasse-25-davb1j37/booking?menu=true&amp;share=true&amp;pId=1455225&amp;cartId=a1a6c67c-64c8-4785-943f-2584a3073359" target="_blank" rel="noopener" data-cta="header">Kostenlose Beratung buchen</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1 · HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Dauerhafte Haarentfernung in Neuss</span>
+        <h1>Nie wieder Stoppeln.<br><em>Glatte Haut, die bleibt.</em></h1>
+        <p class="lead">Mit dem Mediostar-Hochleistungslaser wird die Haarwurzel gezielt verödet. Den Unterschied siehst du schon nach der ersten Sitzung. Du startest mit einer kostenlosen Haut- &amp; Haaranalyse.</p>
+        <ul class="checks">
+          <li><span>Bis zu <b>25&nbsp;% weniger Haare</b> pro Behandlung</span></li>
+          <li><span>NiSV-zertifiziert, sanft &amp; diskret, nur bei Karima persönlich</span></li>
+          <li><span>Faire Preise, z.&nbsp;B. <b>Achseln 49&nbsp;€</b> pro Sitzung</span></li>
+        </ul>
+        <a class="btn" href="https://www.fresha.com/de/a/karima-beauty-neuss-further-strasse-25-davb1j37/booking?menu=true&amp;share=true&amp;pId=1455225&amp;cartId=a1a6c67c-64c8-4785-943f-2584a3073359" target="_blank" rel="noopener" data-cta="hero">
+          Kostenlose Beratung buchen
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <p class="micro"><b>0 € &amp; unverbindlich</b> · Online-Termin in unter 1 Minute</p>
+        <div class="rating"><span class="stars">★★★★★</span><b>4,9</b> bei Google · 101 Bewertungen</div>
+      </div>
+      <div class="hero-img">
+        <img src="https://karimabeauty.de/wp-content/uploads/2026/03/IMG_6012.jpg" alt="Laser-Haarentfernung am Bein mit dem Mediostar bei Karima Beauty in Neuss" width="1250" height="1250" fetchpriority="high">
+        <div class="badge"><strong>1.</strong><span>Sichtbare Lücken schon nach der <b>ersten Sitzung</b></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust-Leiste -->
+  <div class="trustbar">
+    <div class="wrap trust-grid">
+      <div><strong>4,9 ★</strong><span>101 Google-Bewertungen</span></div>
+      <div><strong>NiSV</strong><span>zertifiziertes Fachinstitut</span></div>
+      <div><strong>Mediostar</strong><span>Hochleistungs-Diodenlaser</span></div>
+      <div><strong>6.800+</strong><span>Follower auf Instagram</span></div>
+    </div>
+  </div>
+
+  <!-- 2 · PROBLEM -->
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Kommt dir das bekannt vor?</span>
+      <h2>Rasieren, waxen, epilieren. <em>Und nach zwei Tagen ist alles wieder da.</em></h2>
+      <div class="pain-list">
+        <div class="pain">Du rasierst fast täglich und spürst trotzdem schon am Abend wieder Stoppeln.</div>
+        <div class="pain">Rötungen, Pickel und eingewachsene Haare machen jede Rasur unangenehm.</div>
+        <div class="pain">Du hast schon IPL oder teure Pakete probiert, aber die Haare kamen zurück.</div>
+        <div class="pain">Im Sommer überlegst du zweimal, ob du Kleid oder Bikini anziehst.</div>
+      </div>
+      <p class="pain-close">Das liegt nicht an dir. Es liegt an der Methode.</p>
+    </div>
+  </section>
+
+  <!-- 3 · LÖSUNG / Differenzierung -->
+  <section class="why">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">Warum es bei vielen nicht klappt</span>
+        <h2>Nicht jeder Laser schafft <em>dauerhaft</em>.</h2>
+        <p class="lead">Kräftige, dunkle Haare werden von schwachen Geräten oft nur dünner und wachsen nach. Damit das Ergebnis bleibt, muss die Haarwurzel vollständig verödet werden. Dafür braucht es Leistung und einen Plan.</p>
+      </div>
+      <div class="compare">
+        <div class="col bad">
+          <h3>Typische Erfahrung woanders</h3>
+          <ul>
+            <li>Schwächeres IPL- oder Standardgerät</li>
+            <li>Paket wird verkauft, ohne Haut &amp; Haar genau anzusehen</li>
+            <li>Termine ohne Bezug zum Haarwachstumszyklus</li>
+            <li>Viele Sitzungen, und die Haare werden nur feiner</li>
+          </ul>
+        </div>
+        <div class="col good">
+          <h3>Bei Karima Beauty</h3>
+          <ul>
+            <li>Mediostar, einer der leistungsstärksten Diodenlaser am Markt</li>
+            <li>Gründliche Haut- &amp; Haaranalyse vor dem ersten Impuls</li>
+            <li>Behandlungsplan passend zu deinem Haarwachstumszyklus</li>
+            <li>Ein ehrliches Nein, wenn ein Bereich nicht sinnvoll ist. So zahlst du nichts umsonst.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="zones" aria-label="Behandlungszonen">
+        <span>Oberlippe &amp; Kinn</span><span>Gesicht</span><span>Achseln</span><span>Bikinizone</span><span>Intimbereich</span><span>Po</span><span>Bauch &amp; Brust</span><span>Rücken</span><span>Beine &amp; Arme</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · DIE ZWEI GROSSEN ÄNGSTE: Schmerz & Scham -->
+  <section>
+    <div class="wrap fears-grid">
+      <div class="fears-img">
+        <img src="https://karimabeauty.de/wp-content/uploads/2026/03/IMG_8044-e1772616681280.jpg" alt="Kundin liegt zugedeckt und entspannt während der Laserbehandlung bei Karima" width="1320" height="1730" loading="lazy">
+        <div class="quote">
+          <span class="stars">★★★★★</span>
+          <p>„Hatte mich anfangs geschämt, mich auszuziehen, war während der Behandlung schon vergessen. Ergebnis top!“</p>
+          <small>Google-Bewertung</small>
+        </div>
+      </div>
+      <div>
+        <span class="eyebrow">Ganz ehrlich</span>
+        <h2>Die zwei Fragen, die sich <em>fast jede Frau</em> stellt</h2>
+        <div class="fear">
+          <h3><span>Frage 1</span> „Tut das weh?“</h3>
+          <p>Die meisten Kundinnen empfinden die Behandlung als gut verträglich. Du spürst ein kurzes Wärmegefühl oder leichtes Ziepen, das schnell abklingt. Karima erklärt dir jeden Schritt vorher, und du kannst jederzeit Bescheid sagen.</p>
+        </div>
+        <div class="fear">
+          <h3><span>Frage 2</span> „Ist mir das nicht peinlich?“</h3>
+          <p>Das Gefühl kennt fast jede Kundin, gerade bei Bikinizone und Intimbereich. Bei Karima ist dafür kein Platz:</p>
+          <ul>
+            <li>Ruhiger, privater Raum, nur du und Karima</li>
+            <li>Du bist zugedeckt, frei ist nur die Zone, die gerade behandelt wird</li>
+            <li>Einwegmaterial &amp; frische Schutzfolie bei jeder Kundin</li>
+            <li>Keine Bewertung, kein Kommentar, für Karima ist das Alltag</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · PROOF -->
+  <section class="reviews">
+    <div class="wrap">
+      <div class="rev-head center">
+        <span class="eyebrow">Echte Google-Bewertungen</span>
+        <h2>„Sie nimmt einem <em>die Angst.</em>“</h2>
+        <div class="rating"><span class="stars">★★★★★</span><b>4,9</b> von 5 · 101 Bewertungen</div>
+      </div>
+      <div class="rev-grid">
+        <div class="rev">
+          <span class="stars">★★★★★</span>
+          <p>„Karima ist super! Ihre Beratung, die Details, ihre präzise Arbeit! Sie nimmt einem die Angst und gibt Zuspruch durch ihre unglaubliche Kompetenz. Das Ergebnis war bereits nach der ersten Sitzung super!“</p>
+          <div class="who"><span class="avatar">A</span><div><b>Adisa V.</b><small><svg class="g" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>Google-Bewertung</small></div></div>
+        </div>
+        <div class="rev">
+          <span class="stars">★★★★★</span>
+          <p>„Bin super happy. Bereits nach der ersten Behandlung habe ich erste Ergebnisse gesehen. Fühle mich bei Karima sehr gut aufgehoben und kann sie nur weiterempfehlen.“</p>
+          <div class="who"><span class="avatar">L</span><div><b>Lara H.</b><small><svg class="g" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>Google-Bewertung</small></div></div>
+        </div>
+        <div class="rev">
+          <span class="stars">★★★★★</span>
+          <p>„Ich fühle mich jedes Mal unglaublich wohl &amp; bestens aufgehoben. Die Beratung ist ehrlich, die Arbeit professionell. Da ich bereits bei einigen Studios war und nicht immer gute Erfahrungen gemacht habe …“</p>
+          <div class="who"><span class="avatar">E</span><div><b>Esr G.</b><small><svg class="g" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>Google-Bewertung</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · ABLAUF -->
+  <section>
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">So einfach geht's</span>
+        <h2>In 3 Schritten zu <em>dauerhaft glatter Haut</em></h2>
+        <p class="lead">Du musst nichts vorbereiten und dich zu nichts verpflichten, bevor du weißt, was bei dir möglich ist.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <img src="https://karimabeauty.de/wp-content/uploads/2026/03/IMG_8040_SnapseedCopy-1-e1772616879250.jpg" alt="Karima bei der Haut- und Haaranalyse im Beratungsgespräch" width="1320" height="1720" loading="lazy">
+          <h3>Kostenlose Beratung</h3>
+          <p>Karima schaut sich Haut und Haar genau an und sagt dir ehrlich, welche Ergebnisse bei dir realistisch sind.</p>
+          <span class="tag">0 € · unverbindlich</span>
+        </div>
+        <div class="step">
+          <h3>Dein persönlicher Plan</h3>
+          <p>Nur die Zonen, die wirklich wirken, abgestimmt auf deinen Haarwachstumszyklus. Mit klarem Preis, bevor du dich entscheidest.</p>
+          <span class="tag">Transparent</span>
+        </div>
+        <div class="step">
+          <h3>Behandlung &amp; Begleitung</h3>
+          <p>Sichtbare Ergebnisse ab dem ersten Termin. Karima begleitet dich Schritt für Schritt bis zur Haarfreiheit.</p>
+          <span class="tag">Meist 6 bis 10 Sitzungen</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · PREISE (nach dem Wert) -->
+  <section class="prices">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">Faire, klare Preise</span>
+        <h2>Was kostet <em>dauerhafte Haarfreiheit?</em></h2>
+        <p class="lead">Weniger, als du über die Jahre für Rasierer, Wachs und Termine ausgibst. Beispiele für eine Sitzung:</p>
+      </div>
+      <div class="price-grid">
+        <div class="price"><span>Oberlippe</span><strong>39 €</strong></div>
+        <div class="price"><span>Kinn</span><strong>39 €</strong></div>
+        <div class="price"><span>Beide Achseln</span><strong>49 €</strong></div>
+        <div class="price"><span>Bikinizone</span><strong>49 €</strong></div>
+        <div class="price"><span>Gesicht komplett</span><strong>59 €</strong></div>
+        <div class="price"><span>Intimzone</span><strong>69 €</strong></div>
+      </div>
+      <div class="packs">
+        <div class="pack">
+          <span class="save">18 % gespart</span>
+          <h3>Paket S</h3>
+          <p>3 Leistungen kombiniert</p>
+          <div class="amount"><strong>129 €</strong><s>157 €</s></div>
+        </div>
+        <div class="pack">
+          <span class="save">23 % gespart</span>
+          <h3>Paket Classic</h3>
+          <p>5 Leistungen kombiniert</p>
+          <div class="amount"><strong>249 €</strong><s>325 €</s></div>
+        </div>
+      </div>
+      <p class="price-note"><b>Du musst nichts vorab entscheiden.</b> Welche Zonen und welches Paket für dich sinnvoll sind, klärt Karima in der kostenlosen Beratung.</p>
+      <div class="center" style="margin-top:30px">
+        <a class="btn" href="https://www.fresha.com/de/a/karima-beauty-neuss-further-strasse-25-davb1j37/booking?menu=true&amp;share=true&amp;pId=1455225&amp;cartId=a1a6c67c-64c8-4785-943f-2584a3073359" target="_blank" rel="noopener" data-cta="preise">Kostenlose Beratung sichern</a>
+        <p class="micro">Termine Mo bis Fr, 10 bis 19 Uhr · Further Straße 25, Neuss</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · ÜBER KARIMA + VIDEO -->
+  <section class="about">
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow">Persönlich statt Massenabfertigung</span>
+        <h2>Bei mir bist du <em>kein Paket</em>, sondern ein Mensch.</h2>
+        <p>Viele Frauen erzählen mir von Kommentaren, Vergleichen und Jahren, in denen sie sich in ihrer Haut nicht wohlgefühlt haben. Ich kenne das. Genau deshalb gibt es Karima Beauty.</p>
+        <p>Ich nehme mir für jede Kundin Zeit, sage ehrlich, was möglich ist, und auch, wenn etwas nicht sinnvoll ist. Jede Behandlung mache ich persönlich.</p>
+        <p class="sign">Karima</p>
+      </div>
+      <div class="order-first">
+        <div class="video" id="video">
+          <button type="button" aria-label="Video von Karima abspielen (lädt YouTube)" data-yt="J-3maKgxZgw">
+            <img src="https://karimabeauty.de/wp-content/uploads/2026/03/IMG_8230_SnapseedCopy-e1772617567969.jpg" alt="Karima Beauty im Studio" width="1300" height="2033" loading="lazy">
+            <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+            <span class="vlabel">Lern Karima kennen</span>
+          </button>
+        </div>
+        <p class="video-note">Beim Abspielen wird ein Video von YouTube geladen.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 · QUALIFIZIERUNG -->
+  <section style="background:var(--white)">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">Ehrlich vorab</span>
+        <h2>Ist die Behandlung <em>das Richtige für dich?</em></h2>
+      </div>
+      <div class="fit">
+        <div class="col yes">
+          <h3>Perfekt geeignet, wenn …</h3>
+          <ul>
+            <li>du dunkle oder kräftige Haare hast</li>
+            <li>deine Haut hell bis leicht gebräunt ist</li>
+            <li>du hormonell bedingten Haarwuchs hast (z.&nbsp;B. PCOS)</li>
+            <li>du Rasieren und Waxen endgültig hinter dir lassen willst</li>
+          </ul>
+        </div>
+        <div class="col no">
+          <h3>Bitte vorher abklären, wenn …</h3>
+          <ul>
+            <li>du schwanger bist oder stillst</li>
+            <li>du frische Tattoos in der Behandlungszone hast</li>
+            <li>du bestimmte Medikamente oder Präparate einnimmst</li>
+            <li>du eine Hauterkrankung hast. Das klären wir in der Beratung.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 · FAQ -->
+  <section>
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">Häufige Fragen</span>
+        <h2>Was du dich vielleicht <em>noch fragst</em></h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Ist das Ergebnis wirklich dauerhaft?</summary>
+          <p>Ja. Behandelte Haarwurzeln werden dauerhaft verödet. Bei hormonellen Veränderungen kann vereinzelt leichter Nachwuchs entstehen, der mit wenigen Auffrischungen entfernt wird.</p>
+        </details>
+        <details>
+          <summary>Wie viele Sitzungen brauche ich?</summary>
+          <p>In der Regel 6 bis 10, abhängig von Haut- und Haartyp und der Zone. Die genaue Zahl erfährst du in der kostenlosen Beratung.</p>
+        </details>
+        <details>
+          <summary>Was passiert in der kostenlosen Beratung?</summary>
+          <p>Karima analysiert Haut und Haar, beantwortet deine Fragen und erstellt deinen persönlichen Plan mit Preis. Du entscheidest danach in Ruhe, ohne Verkaufsdruck.</p>
+        </details>
+        <details>
+          <summary>Kann ich danach direkt in den Alltag?</summary>
+          <p>Ja. Nur intensive Sonne, Solarium und starkes Schwitzen solltest du für 24 bis 48 Stunden meiden.</p>
+        </details>
+        <details>
+          <summary>Gibt es Nebenwirkungen?</summary>
+          <p>Selten. Leichte Rötungen oder ein Wärmegefühl können auftreten und klingen in der Regel schnell ab.</p>
+        </details>
+        <details>
+          <summary>Hilft die Behandlung auch bei PCOS?</summary>
+          <p>Ja. Mit einem leistungsstarken Laser wie dem Mediostar lassen sich auch hormonell bedingte, kräftige Haare langfristig entfernen. Eine Auffrischung kann später sinnvoll sein.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 · FINALER CTA -->
+  <section class="final" id="termin">
+    <div class="wrap narrow">
+      <span class="eyebrow">Dein erster Schritt kostet nichts</span>
+      <h2>Stell dir vor, du ziehst im Sommer an, <em>was du willst.</em></h2>
+      <p class="lead">Buche jetzt deine kostenlose Haut- &amp; Haaranalyse. Du erfährst, was bei dir möglich ist, ehrlich und ohne Verkaufsdruck.</p>
+      <a class="btn" href="https://www.fresha.com/de/a/karima-beauty-neuss-further-strasse-25-davb1j37/booking?menu=true&amp;share=true&amp;pId=1455225&amp;cartId=a1a6c67c-64c8-4785-943f-2584a3073359" target="_blank" rel="noopener" data-cta="final">Kostenlose Beratung buchen</a>
+      <p class="micro"><b>0 €</b> · unverbindlich · Online-Buchung in unter 1 Minute</p>
+      <p class="alt">Lieber erst kurz schreiben? <a href="https://wa.me/4915750654304" target="_blank" rel="noopener" data-cta="whatsapp">Frag Karima per WhatsApp</a></p>
+
+      <div class="contact">
+        <div><strong>Adresse</strong>Further Straße 25<br>41462 Neuss</div>
+        <div><strong>Öffnungszeiten</strong>Mo bis Fr, 10 bis 19 Uhr<br>Termine nach Vereinbarung</div>
+        <div><strong>Kontakt</strong><a href="tel:+4915750654304" data-cta="telefon">0157 50654304</a><br><a href="mailto:kontakt@karimabeauty.de">kontakt@karimabeauty.de</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © Karima Beauty · Neuss
+  <br><br>
+  <a href="https://karimabeauty.de/impressum/" target="_blank" rel="noopener">Impressum</a>
+  <a href="https://karimabeauty.de/datenschutz/" target="_blank" rel="noopener">Datenschutz</a>
+</footer>
+
+<!-- Sticky CTA (nur mobil) -->
+<div class="sticky" id="sticky">
+  <a class="btn" style="flex:1" href="https://www.fresha.com/de/a/karima-beauty-neuss-further-strasse-25-davb1j37/booking?menu=true&amp;share=true&amp;pId=1455225&amp;cartId=a1a6c67c-64c8-4785-943f-2584a3073359" target="_blank" rel="noopener" data-cta="sticky">Kostenlose Beratung buchen</a>
+  <a class="wa" href="https://wa.me/4915750654304" target="_blank" rel="noopener" aria-label="WhatsApp" data-cta="whatsapp-sticky"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.5.3-.7.3-1.300.2-1.500-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.700 1 1-3.600-.2-.4C2.700 15.600 2.200 13.800 2.200 12 2.200 6.600 6.600 2.200 12 2.200S21.800 6.600 21.800 12 17.400 21.800 12 21.800zM12 0C5.400 0 0 5.400 0 12c0 2.100.6 4.200 1.600 6L0 24l6.200-1.600c1.800 1 3.800 1.500 5.800 1.500 6.600 0 12-5.400 12-12S18.600 0 12 0z"/></svg></a>
+</div>
+
+<script>
+  // Sticky-CTA erst zeigen, wenn der Hero-Button aus dem Blick ist (und nicht im Abschluss-Bereich)
+  (function(){
+    var s=document.getElementById('sticky'), h=document.querySelector('.hero .btn'), f=document.getElementById('termin');
+    if(!('IntersectionObserver' in window)||!s||!h) return;
+    var heroVisible=true, finalVisible=false;
+    function upd(){ s.classList.toggle('show', !heroVisible && !finalVisible); }
+    new IntersectionObserver(function(e){heroVisible=e[0].isIntersecting;upd();}).observe(h);
+    new IntersectionObserver(function(e){finalVisible=e[0].isIntersecting;upd();}).observe(f);
+  })();
+
+  // YouTube erst nach Klick laden (DSGVO, youtube-nocookie)
+  document.querySelectorAll('[data-yt]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var f=document.createElement('iframe');
+      f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-yt')+'?autoplay=1&rel=0&playsinline=1';
+      f.title='Karima Beauty Video';
+      f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen=true;
+      b.replaceWith(f);
+      (window.dataLayer=window.dataLayer||[]).push({event:'lp_video_play'});
+    });
+  });
+
+  // CTA-Klicks für A/B-Auswertung (Google Ads / GTM)
+  window.dataLayer=window.dataLayer||[];
+  document.querySelectorAll('[data-cta]').forEach(function(a){
+    a.addEventListener('click',function(){
+      window.dataLayer.push({event:'lp_cta_click',cta_position:a.getAttribute('data-cta'),page_variant:'landingpage_b'});
+    });
+  });
+</script>
+</body>
+</html>
