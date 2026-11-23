@@ -15,11 +15,28 @@
   <link rel="preload" as="image" href="https://karimabeauty.de/wp-content/uploads/2026/03/IMG_6012.jpg">
 
   <!--
-    TRACKING (vor Livegang einsetzen):
-    Google-Ads-Tag (gtag.js) + Conversion-Aktion "Klick auf Beratung buchen" hier einbinden.
-    erst NACH Einwilligung im Cookie-Banner laden. Alle CTA-Links tragen data-cta="…",
-    das Script am Ende schiebt bei Klick ein Event "lp_cta_click" in den dataLayer.
+    TRACKING & CONSENT
+    1. Container-ID unten bei GTM_ID eintragen (z. B. 'GTM-ABC1234').
+    2. Der Google Tag Manager wird ERST nach Einwilligung im Cookie-Banner geladen.
+    3. Google Consent Mode v2: Standard = alles abgelehnt, Update nach Auswahl.
+    4. Events im dataLayer: lp_cta_click (cta_position), lp_video_play, cookie_consent_update.
   -->
+  <script>
+    window.GTM_ID = '';            // <-- hier die GTM-Container-ID eintragen
+    window.CONSENT_VERSION = '1';  // erhöhen, wenn neue Dienste dazukommen -> Banner erscheint erneut
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      functionality_storage: 'granted',
+      security_storage: 'granted',
+      wait_for_update: 500
+    });
+    gtag('set', 'ads_data_redaction', true);
+  </script>
 
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -249,6 +266,44 @@
       .sticky .btn{padding:14px 16px;font-size:1rem;box-shadow:none;min-height:52px}
       .sticky .wa{flex:0 0 52px;height:52px;display:grid;place-items:center;border:1.5px solid var(--line);border-radius:999px}
       .sticky .wa svg{width:22px;height:22px;fill:#25a244}
+    }
+    /* ===== Cookie-Banner ===== */
+    .cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:100;max-width:560px;margin-left:auto;background:var(--white);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 50px rgba(42,34,32,.22);padding:24px;font-size:.92rem;color:var(--muted);display:none}
+    .cc.open{display:block}
+    .cc h2{font-size:1.25rem;color:var(--ink);margin-bottom:8px}
+    .cc p{margin-bottom:10px;line-height:1.55}
+    .cc a{color:var(--wine);font-weight:700}
+    .cc-links{font-size:.82rem;margin-bottom:16px}
+    .cc-links a{margin-right:14px;font-weight:400}
+    .cc-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .cc-btn{font:inherit;font-weight:700;font-size:.95rem;min-height:50px;border-radius:999px;cursor:pointer;border:1.5px solid var(--wine);background:var(--wine);color:#fff;padding:12px 16px}
+    .cc-btn:hover{background:var(--wine-dark);border-color:var(--wine-dark)}
+    .cc-more{all:unset;cursor:pointer;display:block;margin:14px auto 0;font-size:.85rem;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+    .cc-more:focus-visible,.cc-btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+    .cc-cats{display:none;margin:6px 0 16px;border-top:1px solid var(--line)}
+    .cc.details .cc-cats{display:block}
+    .cc.details .cc-more{display:none}
+    .cc-cat{border-bottom:1px solid var(--line);padding:14px 0}
+    .cc-cat-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .cc-cat-head b{color:var(--ink);font-size:.95rem}
+    .cc-cat p{margin:6px 0 0;font-size:.84rem}
+    .cc-cat small{display:block;margin-top:4px;font-size:.78rem;color:#8a7c74}
+    .cc-switch{position:relative;width:46px;height:26px;flex:none}
+    .cc-switch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer;z-index:1}
+    .cc-switch span{position:absolute;inset:0;border-radius:999px;background:#cfc3b3;transition:background .2s}
+    .cc-switch span::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+    .cc-switch input:checked+span{background:var(--wine)}
+    .cc-switch input:checked+span::after{transform:translateX(20px)}
+    .cc-switch input:disabled+span{opacity:.55}
+    .cc-switch input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+    .cc-save{display:none;width:100%;margin-top:10px;background:transparent;color:var(--wine)}
+    .cc-save:hover{background:var(--cream);color:var(--wine)}
+    .cc.details .cc-save{display:block}
+    .cc-open .sticky{display:none!important}
+    .cc-footer-link{all:unset;cursor:pointer;color:#cbbfae;margin:0 10px;text-decoration:underline;text-underline-offset:3px}
+    @media (max-width:680px){
+      .cc{left:0;right:0;bottom:0;border-radius:20px 20px 0 0;padding:22px 18px calc(18px + env(safe-area-inset-bottom));max-height:88vh;overflow-y:auto}
+      .cc-actions{grid-template-columns:1fr}
     }
   </style>
 </head>
@@ -593,7 +648,39 @@
   <br><br>
   <a href="https://karimabeauty.de/impressum/" target="_blank" rel="noopener">Impressum</a>
   <a href="https://karimabeauty.de/datenschutz/" target="_blank" rel="noopener">Datenschutz</a>
+  <button type="button" class="cc-footer-link" id="cc-reopen">Cookie-Einstellungen</button>
 </footer>
+
+<!-- Cookie-Banner (Einwilligung nach TDDDG § 25 / DSGVO) -->
+<div class="cc" id="cc" role="dialog" aria-modal="false" aria-labelledby="cc-title">
+  <h2 id="cc-title">Deine Privatsphäre</h2>
+  <p>Wir möchten mit Cookies messen, ob unsere Google-Anzeigen zu Terminbuchungen führen, und dir passende Werbung zeigen. Das hilft uns, unser Angebot zu verbessern. Dabei werden Daten an Google übertragen, auch in die USA. Du entscheidest frei, deine Wahl kannst du jederzeit über „Cookie-Einstellungen“ unten auf der Seite ändern.</p>
+  <p class="cc-links"><a href="https://karimabeauty.de/datenschutz/" target="_blank" rel="noopener">Datenschutz</a><a href="https://karimabeauty.de/impressum/" target="_blank" rel="noopener">Impressum</a></p>
+
+  <div class="cc-cats" id="cc-cats">
+    <div class="cc-cat">
+      <div class="cc-cat-head"><b>Notwendig</b><label class="cc-switch"><input type="checkbox" checked disabled aria-label="Notwendig (immer aktiv)"><span></span></label></div>
+      <p>Speichert nur deine Cookie-Auswahl im Browser, ohne persönliche Kennung. Immer aktiv.</p>
+    </div>
+    <div class="cc-cat">
+      <div class="cc-cat-head"><b>Statistik</b><label class="cc-switch"><input type="checkbox" id="cc-analytics" aria-label="Statistik erlauben"><span></span></label></div>
+      <p>Hilft uns zu verstehen, wie die Seite genutzt wird.</p>
+      <small>Google Analytics über Google Tag Manager · Google Ireland Ltd. · Übermittlung in die USA möglich (EU-US Data Privacy Framework)</small>
+    </div>
+    <div class="cc-cat">
+      <div class="cc-cat-head"><b>Marketing</b><label class="cc-switch"><input type="checkbox" id="cc-marketing" aria-label="Marketing erlauben"><span></span></label></div>
+      <p>Misst, ob ein Klick auf unsere Google-Anzeige zu einer Terminbuchung führt, und ermöglicht passende Werbung.</p>
+      <small>Google Ads Conversion-Tracking &amp; Remarketing über Google Tag Manager · Google Ireland Ltd. · Übermittlung in die USA möglich (EU-US Data Privacy Framework)</small>
+    </div>
+  </div>
+
+  <div class="cc-actions">
+    <button type="button" class="cc-btn" id="cc-deny">Nur notwendige</button>
+    <button type="button" class="cc-btn" id="cc-accept">Alle akzeptieren</button>
+  </div>
+  <button type="button" class="cc-btn cc-save" id="cc-save">Auswahl speichern</button>
+  <button type="button" class="cc-more" id="cc-more">Einstellungen anpassen</button>
+</div>
 
 <!-- Sticky CTA (nur mobil) -->
 <div class="sticky" id="sticky">
@@ -624,6 +711,63 @@
       (window.dataLayer=window.dataLayer||[]).push({event:'lp_video_play'});
     });
   });
+
+  // ===== Cookie-Consent + Google Tag Manager =====
+  (function(){
+    var KEY='kb_consent', MAX_AGE=365*24*60*60*1000;
+    var box=document.getElementById('cc'), an=document.getElementById('cc-analytics'), mk=document.getElementById('cc-marketing');
+    var gtmLoaded=false;
+
+    function read(){
+      try{
+        var c=JSON.parse(localStorage.getItem(KEY));
+        if(!c||c.v!==window.CONSENT_VERSION||Date.now()-c.t>MAX_AGE) return null; // nach 12 Monaten neu fragen
+        return c;
+      }catch(e){ return null; }
+    }
+    function loadGTM(){
+      if(gtmLoaded||!window.GTM_ID) return;
+      gtmLoaded=true;
+      dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
+      var s=document.createElement('script'); s.async=true;
+      s.src='https://www.googletagmanager.com/gtm.js?id='+encodeURIComponent(window.GTM_ID);
+      document.head.appendChild(s);
+    }
+    function apply(c){
+      gtag('consent','update',{
+        analytics_storage:c.analytics?'granted':'denied',
+        ad_storage:c.marketing?'granted':'denied',
+        ad_user_data:c.marketing?'granted':'denied',
+        ad_personalization:c.marketing?'granted':'denied'
+      });
+      dataLayer.push({event:'cookie_consent_update',consent_analytics:c.analytics,consent_marketing:c.marketing});
+      if(c.analytics||c.marketing) loadGTM();
+    }
+    function save(analytics,marketing){
+      var hadGTM=gtmLoaded;
+      var c={v:window.CONSENT_VERSION,t:Date.now(),analytics:!!analytics,marketing:!!marketing};
+      try{ localStorage.setItem(KEY,JSON.stringify(c)); }catch(e){}
+      apply(c); close();
+      // Widerruf: bereits geladene Google-Skripte lassen sich nur durch Neuladen entfernen
+      if(hadGTM&&!c.analytics&&!c.marketing) location.reload();
+    }
+    function open(details){
+      var c=read()||{analytics:false,marketing:false};
+      an.checked=c.analytics; mk.checked=c.marketing;
+      box.classList.toggle('details',!!details);
+      box.classList.add('open'); document.body.classList.add('cc-open');
+    }
+    function close(){ box.classList.remove('open','details'); document.body.classList.remove('cc-open'); }
+
+    document.getElementById('cc-accept').addEventListener('click',function(){ save(true,true); });
+    document.getElementById('cc-deny').addEventListener('click',function(){ save(false,false); });
+    document.getElementById('cc-save').addEventListener('click',function(){ save(an.checked,mk.checked); });
+    document.getElementById('cc-more').addEventListener('click',function(){ box.classList.add('details'); an.focus(); });
+    document.getElementById('cc-reopen').addEventListener('click',function(){ open(true); });
+
+    var c=read();
+    if(c) apply(c); else open(false);
+  })();
 
   // CTA-Klicks für A/B-Auswertung (Google Ads / GTM)
   window.dataLayer=window.dataLayer||[];
